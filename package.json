@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/STerrible/RPG-game.git"
+    "url": "git+https://github.com/STerrible/uni-java-hw-8.git"
   },
   "keywords": [
     "rpg",
@@ -21,9 +21,9 @@
   "author": "STerrible",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/STerrible/RPG-game/issues"
+    "url": "https://github.com/STerrible/uni-java-hw-8/issues"
   },
-  "homepage": "https://github.com/STerrible/RPG-game#readme",
+  "homepage": "https://github.com/STerrible/uni-java-hw-8#readme",
   "dependencies": {
     "core-js": "^3.49.0"
   },
